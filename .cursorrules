@@ -1,0 +1,17 @@
+# Scratchpad
+
+## Current Task
+[x] Inspect active terminal output for errors
+[x] Identify source file and root cause
+[x] Fix parsing/runtime issues in Weather component
+[x] Confirm no new lint issues
+
+## Notes
+- The active dev server reported a Vite parse error in `src/components/Weather.jsx`.
+- Additional nearby issues would cause runtime failures even after parse fix.
+
+# Lessons
+
+## Cursor learned
+- In OpenWeather responses, icon metadata comes from `data.weather[0].icon` (lowercase `weather`), not `data.Weather`.
+- In object literals for React state updates, missing commas between properties can trigger Vite parse errors (`Expected ',' or '}'`).
